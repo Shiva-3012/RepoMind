@@ -165,10 +165,6 @@ Check installed dependency consistency with:
 python -m pip check
 ```
 
-## Screenshots
-
-Screenshots can be added here when shareable captures are available.
-
 ## Known limitations
 
 - AI features depend on the configured model provider. The default Ollama model runs locally, but larger files and pull request diffs may be truncated to fit the prompt.
