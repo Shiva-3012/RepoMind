@@ -2,51 +2,13 @@
 
 **An AI-assisted workspace for exploring and reviewing GitHub repositories.** RepoMind combines a Streamlit interface, a FastAPI service, GitHub data, local SQLite history, and an Ollama model. Its default model is `qwen2.5:3b`, running locally through Ollama.
 
-## Application Screenshots
-
-### Dashboard
-
-The dashboard brings repository health, activity, languages, and issue and pull request counts together.
-
-![Dashboard](docs/screenshots/Dashboard.png)
-
-### AI Assistant
-
-Ask questions about a repository with optional live repository context and the configured language model.
-
-![AI Assistant](docs/screenshots/AI%20Assistant.png)
-
-### Code Analyzer
-
-Review source files with static code metrics and AI-generated feedback.
-
-![Code Analyzer](docs/screenshots/Code%20Analyzer.png)
-
-### Issue Analyzer
-
-Inspect GitHub issues and get AI-assisted summaries, triage, and suggested next steps.
-
-![Issue Analyzer](docs/screenshots/Issue%20Analyzer.png)
-
-### Repository Explorer
-
-Browse repository folders and files, then open selected code for analysis.
-
-![Repository Explorer](docs/screenshots/Repository%20Explorer.png)
-
-### Repository Health
-
-See the weighted repository health score and the GitHub data behind its dimensions.
-
-![Repository Health](docs/screenshots/Repository%20Health.png)
-
 ## Problem
 
-Repository review often means switching between code browsing, issue and pull request pages, repository metrics, and separate AI tools. That scatters context and makes an initial review harder to follow.
+Understanding and managing large GitHub repositories can be challenging, especially for developers working with unfamiliar codebases. Developers often spend significant time exploring file structures, understanding code, tracking issues, reviewing pull requests, and identifying potential problems. Finding relevant information across multiple files and repository sections manually can be time-consuming and inefficient. Existing GitHub tools provide repository information, but developers may still need to switch between different sections to understand the overall project. This creates a need for a centralized, intelligent assistant that simplifies repository exploration and analysis.
 
-## Solution
+## Proposed Solution
 
-RepoMind brings those workflows into one local application. It fetches repository information from GitHub, presents browsing and analysis tools in a web UI, and can send relevant repository context to a locally hosted Ollama model. GitHub-derived metrics and model-generated commentary are presented as separate kinds of information.
+RepoMind is an AI-powered GitHub Repository Assistant designed to make repository understanding and management easier. It connects to GitHub repositories and provides a centralized platform to explore project structures, analyze source code, review issues and pull requests, and evaluate repository health. By integrating a locally hosted Ollama language model, RepoMind enables users to ask questions about their repositories and receive AI-generated explanations and insights. It also uses FastAPI, Streamlit, and an MCP server to organize backend services, provide an interactive interface, and support repository-related tools. The system aims to reduce manual effort, improve developer productivity, and make working with unfamiliar repositories more efficient.
 
 ## Features
 
@@ -202,6 +164,43 @@ Check installed dependency consistency with:
 ```powershell
 python -m pip check
 ```
+## Application Screenshots
+
+### Dashboard
+
+The dashboard brings repository health, activity, languages, and issue and pull request counts together.
+
+![Dashboard](docs/screenshots/Dashboard.png)
+
+### AI Assistant
+
+Ask questions about a repository with optional live repository context and the configured language model.
+
+![AI Assistant](docs/screenshots/AI%20Assistant.png)
+
+### Code Analyzer
+
+Review source files with static code metrics and AI-generated feedback.
+
+![Code Analyzer](docs/screenshots/Code%20Analyzer.png)
+
+### Issue Analyzer
+
+Inspect GitHub issues and get AI-assisted summaries, triage, and suggested next steps.
+
+![Issue Analyzer](docs/screenshots/Issue%20Analyzer.png)
+
+### Repository Explorer
+
+Browse repository folders and files, then open selected code for analysis.
+
+![Repository Explorer](docs/screenshots/Repository%20Explorer.png)
+
+### Repository Health
+
+See the weighted repository health score and the GitHub data behind its dimensions.
+
+![Repository Health](docs/screenshots/Repository%20Health.png)
 
 ## Known limitations
 
