@@ -2,6 +2,44 @@
 
 **An AI-assisted workspace for exploring and reviewing GitHub repositories.** RepoMind combines a Streamlit interface, a FastAPI service, GitHub data, local SQLite history, and an Ollama model. Its default model is `qwen2.5:3b`, running locally through Ollama.
 
+## Application Screenshots
+
+### Dashboard
+
+The dashboard brings repository health, activity, languages, and issue and pull request counts together.
+
+![Dashboard](docs/screenshots/Dashboard.png)
+
+### AI Assistant
+
+Ask questions about a repository with optional live repository context and the configured language model.
+
+![AI Assistant](docs/screenshots/AI%20Assistant.png)
+
+### Code Analyzer
+
+Review source files with static code metrics and AI-generated feedback.
+
+![Code Analyzer](docs/screenshots/Code%20Analyzer.png)
+
+### Issue Analyzer
+
+Inspect GitHub issues and get AI-assisted summaries, triage, and suggested next steps.
+
+![Issue Analyzer](docs/screenshots/Issue%20Analyzer.png)
+
+### Repository Explorer
+
+Browse repository folders and files, then open selected code for analysis.
+
+![Repository Explorer](docs/screenshots/Repository%20Explorer.png)
+
+### Repository Health
+
+See the weighted repository health score and the GitHub data behind its dimensions.
+
+![Repository Health](docs/screenshots/Repository%20Health.png)
+
 ## Problem
 
 Repository review often means switching between code browsing, issue and pull request pages, repository metrics, and separate AI tools. That scatters context and makes an initial review harder to follow.
