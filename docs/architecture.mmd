@@ -1,0 +1,20 @@
+graph LR
+    Browser --> Streamlit[Streamlit UI<br/>frontend/app.py<br/>8501]
+    Streamlit --> APIClient[frontend/utils/api_client.py<br/>HTTP JSON]
+    APIClient --> FastAPI[FastAPI<br/>backend/api/app.py<br/>8000]
+
+    FastAPI --> GitHubService[GitHubService]
+    GitHubService --> GitHubClient[GitHubClient / PyGithub]
+    GitHubClient --> GitHub[GitHub REST API]
+
+    FastAPI --> Orchestrator[AIOrchestrator]
+    Orchestrator --> LLMClient[LLMClient]
+    LLMClient --> Ollama[Ollama /api/chat<br/>11434]
+
+    FastAPI --> Database[SQLAlchemy async]
+    Database --> SQLite[(repomind.db)]
+
+    MCPClient[MCP client] --> MCP[MCP Server<br/>mcp_server/server.py<br/>8080]
+    MCP --> MCPTools[13 repository, issue/PR,<br/>and analysis tools]
+    MCPTools --> GitHubClient
+    MCPTools --> StaticAnalysis[Static analysis utilities]

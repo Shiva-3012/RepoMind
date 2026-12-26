@@ -1,0 +1,62 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Python environments and generated files
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.Python
+
+# Test, lint, and type-check caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Local data, logs, and backups
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+.stabilization_backup/
+*.zip
+.repomind.pids.json
+
+# Local application state
+mcp_data/
+.mcp/
+
+# Private editor and assistant settings
+.vscode/
+.idea/
+.claude/settings.local.json
+*.swp
+*.swo
+*~
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+*.bak
+
+# Streamlit configuration is safe to share; ignore other local Streamlit state
+.streamlit/*
+!.streamlit/config.toml
+
+# Documentation build output
+docs/_build/
