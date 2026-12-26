@@ -4,12 +4,11 @@
 
 ## Problem
 
-Understanding and managing large GitHub repositories can be challenging, especially for developers working with unfamiliar codebases. Developers often spend significant time exploring file structures, understanding code, tracking issues, reviewing pull requests, and identifying potential problems. Finding relevant information across multiple files and repository sections manually can be time-consuming and inefficient. Existing GitHub tools provide repository information, but developers may still need to switch between different sections to understand the overall project. This creates a need for a centralized, intelligent assistant that simplifies repository exploration and analysis.
+Understanding and managing GitHub repositories can be time-consuming, especially when working with unfamiliar or complex codebases. Developers often struggle to explore project structures, understand source code, track issues, review pull requests, and identify repository problems. Switching between different tools and sections makes repository analysis less efficient. There is a need for a centralized solution that simplifies these tasks.
 
 ## Proposed Solution
 
-RepoMind is an AI-powered GitHub Repository Assistant designed to make repository understanding and management easier. It connects to GitHub repositories and provides a centralized platform to explore project structures, analyze source code, review issues and pull requests, and evaluate repository health. By integrating a locally hosted Ollama language model, RepoMind enables users to ask questions about their repositories and receive AI-generated explanations and insights. It also uses FastAPI, Streamlit, and an MCP server to organize backend services, provide an interactive interface, and support repository-related tools. The system aims to reduce manual effort, improve developer productivity, and make working with unfamiliar repositories more efficient.
-
+RepoMind is an AI-powered GitHub Repository Assistant that helps developers understand and analyze repositories through a single platform. It provides features for repository exploration, code analysis, issue and pull request analysis, and repository health monitoring. By integrating a locally hosted Ollama model, it also answers repository-related questions and generates useful explanations. This reduces manual effort and improves developer productivity.
 ## Features
 
 - Repository dashboard with GitHub metrics, languages, recent commits, and issue and pull request counts.
